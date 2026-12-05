@@ -23,7 +23,7 @@ nav .btn{padding:10px 20px;font-size:15px;margin-left:26px;color:var(--cream)}
 .hero{padding:56px 0 40px}.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
 .hero .sub{font-size:20px;color:var(--muted);margin:0 0 28px;max-width:520px}
 .hero .ill{border-radius:32px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 30px 60px -30px rgba(61,58,75,.35)}
-.hero .ill img{width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.hero .ill img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--muted)}
 .trust span{display:flex;align-items:center;gap:8px}.trust span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage)}
